@@ -35,13 +35,13 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 1. **Image Summarizer**
 - Extracts and summarizes text from images, including charts, handwritten notes, and whiteboards.
 - Provides quick visual data interpretation—perfect for students, researchers, and professionals working with visual materials.
-1. **YouTube Summarizer**
+2. **YouTube Summarizer**
 - Transcribes, summarizes, and timestamps video content.
 - Supports Q&A about the video and can even process entire playlists for fast knowledge extraction.
-1. **Mind Map Generator**
+3. **Mind Map Generator**
 - Instantly transforms documents, links, or transcripts into editable mind maps.
 - Helps you visualize complex ideas, structure projects, and enhance deep learning.
-1. **AI Analysis Agents**\
+4. **AI Analysis Agents**\
    ` `Delivers tailored insights across a variety of domains, including:
 - Market trends and competitor analysis
 - Business model evaluation
@@ -54,7 +54,7 @@ iWeaver is powered by 100+ AI Agents—each designed to tackle specific tasks wi
 
 <a name="heading_5"></a>**Step 1: Sign Up & Log In**
 
-- Open your browser and go to: [**https://www.iweaver.ai**](https://www.iweaver.ai/)** Or search **“iWeaver AI”** on Google and click the official site.
+- Open your browser and go to: [**https://www.iweaver.ai**](https://www.iweaver.ai/) Or search **“iWeaver AI”** on Google and click the official site.
 - On the homepage, click the **“Log In”** button in the top-right corner.
 
 ![](Aspose.Words.60009af7-d547-4528-83e6-0e11604a788a.001.png)
